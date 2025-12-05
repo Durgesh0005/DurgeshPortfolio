@@ -1,0 +1,65 @@
+/* style.css */
+
+/* General Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    background: black;
+    overflow-x: hidden;
+}
+
+
+@keyframes rainbow {
+    0% { background-position: 0% }
+    100% { background-position: 100% }
+}
+
+/* Make sure parallax section has relative or fixed height */
+.parallax {
+  position: relative;
+  will-change: transform;
+}
+
+@media (max-width: 768px) {
+  .project-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch; /* makes buttons full-width */
+  }
+}
+
+
+
+/* Optional styling for full-screen parallax sections */
+section.parallax {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  color: white;
+  background: url('your-image.jpg') center/cover no-repeat;
+}
+
+.typing {
+  font-size: 1.2rem;
+  color: #b1bfcf;
+  max-width: 800px;
+  margin: 0 auto;
+  border-right: 2px solid #58a6ff;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 0;
+  animation: typing 18s steps(320, end) forwards, blink 0.7s infinite;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 320ch } /* match your full text length */
+}
+
+@keyframes blink {
+  0%, 100% { border-color: transparent }
+  50% { border-color: #58a6ff }
+}

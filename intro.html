@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Welcome - Durgesh Gaur</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+  <!-- Typed.js -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Outfit', sans-serif;
+      background: black;
+      color: #fff;
+      overflow-x: hidden;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 0;
+    }
+
+    .glass-container {
+      position: relative;
+      z-index: 2;
+      width: 90%;
+      max-width: 600px;
+      padding: 40px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 20px rgba(88, 166, 255, 0.2);
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .name span {
+      display: inline-block;
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: #00ffcc;
+      text-shadow: 0 0 10px #00ffcc;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    .name span:hover {
+      color: #ff69b4;
+      text-shadow: 0 0 15px #ff69b4, 0 0 25px #ff69b4;
+    }
+
+    .intro-info {
+      margin-top: 15px;
+      font-size: 1rem;
+      color: #b3d4ff;
+      display: none;
+      animation: fadeIn 0.5s ease-in-out forwards;
+    }
+
+    .glass-container:hover .intro-info {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .typing {
+      margin-top: 25px;
+      font-size: 1.1rem;
+      color: #58a6ff;
+      font-weight: bold;
+    }
+
+    .btn-back {
+      margin-top: 30px;
+      display: inline-block;
+      padding: 12px 25px;
+      background-color: #58a6ff;
+      color: #000;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .btn-back:hover {
+      background-color: #1f6feb;
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+      color: #ccc;
+      padding: 20px;
+      font-size: 0.9rem;
+      z-index: 2;
+      position: relative;
+    }
+
+    .social-icons a {
+      color: #58a6ff;
+      margin: 0 10px;
+      font-size: 1.5rem;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #ff69b4;
+    }
+  </style>
+</head>
+<body>
+
+<canvas id="matrix"></canvas>
+
+<div class="glass-container">
+  <h1 class="name">
+    <span>D</span><span>U</span><span>R</span><span>G</span><span>E</span><span>S</span><span>H</span>
+    &nbsp;
+    <span>G</span><span>A</span><span>U</span><span>R</span>
+  </h1>
+
+  <div class="intro-info">
+    👋 Hi, I'm Durgesh Gaur!
+    <p>I'm a 20-year-old aspiring tech enthusiast, born and brought up in the vibrant coastal city of <strong>Mangalore.</strong></p> 
+    <p><strong>My academic journey began at Shree Gujarathi English Medium School,</strong> followed by my pre-university education in the <strong>CSBA stream at St Aloysius PU College.</strong></p>
+    <p><strong>I'm currently pursuing my Bachelor of Computer Applications (BCA) at St Aloysius Degree College,</strong> where I continue to expand my knowledge and passion for technology.</p>
+    <p>Apart from academics, <strong>I'm also actively involved in the real estate and civil business,</strong> showcasing my entrepreneurial spirit and love for building things both digitally and physically.</p>
+    <p>In my free time, I enjoy exploring new innovations, networking, and indulging in my hobbies such as:</p>
+    <ul>
+      <li>Learning new tech tools & trends</li>
+      <li>Traveling and experiencing different cultures</li>
+      <li>Engaging with real-world business projects</li>
+      <li>Designing and developing creative solutions</li>
+    </ul>
+    <p>With a mix of academic curiosity and business acumen, <strong>I'm on a mission to blend technology with real-world impact.</strong></p>
+  </div>
+
+  <p class="typing"></p>
+
+  <a href="index.html" class="btn-back"><strong>← Back to Portfolio</strong></a>
+</div>
+
+<footer>
+  <div class="social-icons">
+    <a href="https://www.linkedin.com/in/durgesh-gaur-462413371/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+    <a href="https://www.facebook.com/arjun.gour.77985/about" target="_blank" title="Facebook"><i class="fab fa-facebook"></i></a>
+    <a href="https://www.instagram.com/_._durgesh___?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+    <a href="https://github.com/Durgesh0005" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+    <a href="https://www.behance.net/durgeshagaur" target="_blank" title="Behance"><i class="fab fa-behance"></i></a>
+  </div>
+  <p>© 2025 Durgesh Gaur. All Rights Reserved.</p>
+</footer>
+
+<!-- Typed.js -->
+<script>
+  new Typed('.typing', {
+    strings: [
+      "I love building tech for the future.",
+      "Web Developer | ML Enthusiast | Cybersecurity Explorer.",
+      "Turning ideas into real digital products."
+    ],
+    typeSpeed: 50,
+    backSpeed: 25,
+    loop: true
+  });
+</script>
+
+<!-- Matrix Rain -->
+<script>
+  const canvas = document.getElementById('matrix');
+  const ctx = canvas.getContext('2d');
+
+  function setCanvasSize() {
+    canvas.height = window.innerHeight;
+    canvas.width = window.innerWidth;
+  }
+
+  setCanvasSize();
+
+  const letters = "アカサタナハマヤラワ0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+  const fontSize = 14;
+  const columns = Math.floor(window.innerWidth / fontSize);
+  const drops = Array(columns).fill(1);
+
+  function draw() {
+    ctx.fillStyle = "rgba(0, 0, 0, 0.05)";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+    ctx.fillStyle = "#58a6ff";
+    ctx.font = fontSize + "px monospace";
+
+    for (let i = 0; i < drops.length; i++) {
+      const text = letters.charAt(Math.floor(Math.random() * letters.length));
+      ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+      if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+        drops[i] = 0;
+      }
+      drops[i]++;
+    }
+  }
+
+  setInterval(draw, 33);
+  window.addEventListener('resize', setCanvasSize);
+</script>
+
+<!-- Voice Welcome -->
+<script>
+  window.onload = function () {
+    const message = new SpeechSynthesisUtterance("Welcome to Durgesh Gaur's introduction page. Explore to know more about me.");
+    message.pitch = 1.1;
+    message.rate = 1;
+    message.volume = 1;
+    speechSynthesis.speak(message);
+  }
+</script>
+
+</body>
+</html>
